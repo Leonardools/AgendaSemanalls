@@ -1,4 +1,0 @@
-// Refeições são lembretes organizacionais, não prescrições nutricionais.
-import {isoDate,instances} from './schedule.js';
-import {header,entry,empty,button,icon,esc} from './ui.js';
-export function renderMeals(state){const items=instances(state,'meals',isoDate());return `${header('Minha Alimentação','Horários flexíveis para dias de trabalho e folga, sem dieta obrigatória.','meals')}<div class="card"><h2>Refeições de hoje</h2>${items.sort((a,b)=>a.time.localeCompare(b.time)).map(x=>entry(x)).join('')||empty('Nenhuma refeição para hoje.')}</div><div class="card"><h2>Horários cadastrados</h2>${state.meals.map(x=>`<div class="template-row"><span><strong>${esc(x.time)}</strong> · ${esc(x.title)} · ${x.dayType==='work'?'Trabalho':x.dayType==='off'?'Folga':'Todos os dias'}</span>${button(icon('pencil'),'edit',`data-collection="meals" data-id="${esc(x.id)}"`,'mini')}</div>`).join('')||empty()}</div>`;}
