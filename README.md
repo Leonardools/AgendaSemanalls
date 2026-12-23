@@ -1,4 +1,4 @@
-ainel de organização pessoal para funcionar sem backend e publicar no GitHub Pages. Interface adaptável a desktop, tablet e celular, com tema escuro e claro.
+painel de organização pessoal para funcionar sem backend e publicar no GitHub Pages. Interface adaptável a desktop, tablet e celular, com tema escuro e claro.
 
 1. Arquitetura
 life-os/
